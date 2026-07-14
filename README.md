@@ -31,7 +31,7 @@ My goal is to become a Full-Stack Developer and AI Engineer by building impactfu
 ## 📬 Contact
 
 * **Name:** Bittu Sadhuka
-* **GitHub:**
+* **GitHub:**https://github.com/bittusadhuka-sketch
 * **Email:**bittusadhuka@gmail.com
 
 Thank you for visiting my portfolio! Feel free to explore my projects and connect with me.
